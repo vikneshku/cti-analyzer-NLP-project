@@ -1,0 +1,4 @@
+Threat report (English)
+On 12 March our SOC observed a phishing campaign. The Ryuk ransomware, linked to the group Wizard Spider, contacted the server 45.132.88.19 and 185.77.21.44.
+The attackers exploited CVE-2023-4863 and used technique T1059.001 to run commands. The loader finance_tool.exe was downloaded from portal-update.example.com.
+Sample hash: 3a7bd3e2360a3d29eea436fcfb7e44c735d117c42d1c1835420b6b9942dd4f1b
